@@ -1,5 +1,29 @@
 # secrano.github.io
 
+--- Git Day: L5D4 - war.
+
+# --- 
+
+- Ref img, source: [twt@](https://x.com/wonderofscience/status/2126738067218186600)
+
+- Ref img, source: [twt@](https://x.com/grandia42783429/status/2126600593116651977)
+
+- Ref img, source: [twt@](https://x.com/wonderofscience/status/2126718318430069037)
+
+# ---
+
+- Ref img, source: [twt@](https://x.com/AnimuCollect/status/2126568014547959950)
+
+# ---
+
+- Ref img, source: [twt@](https://x.com/wonderofscience/status/2126686861305196744)
+
+- Ref img, source: [twt@](https://x.com/DemizuPosuka/status/2126680229305565415)
+
+# ---
+
+<br/>
+
 --- Git Day: L5C7 - boi.
 
 # ---
