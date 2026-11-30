@@ -2,6 +2,11 @@
 
 --- Git Day: L5D4 - war.
 
+# ---
+
+- Ref img, source: [twt@](https://x.com/me_txing085/status/2126996122300477516)
+
+# ---
 # --- 
 
 - Ref img, source: [twt@](https://x.com/wonderofscience/status/2126738067218186600)
