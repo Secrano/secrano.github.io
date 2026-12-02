@@ -7,6 +7,35 @@
 - Ref img, source: [twt@](https://x.com/me_txing085/status/2126996122300477516)
 
 # ---
+# ---
+
+- Ref img, source: [twt@](https://x.com/jeremyphoward/status/2127804901778723010)
+
+- Ref img, source: [twt@](https://x.com/shub0414/status/2127681609503482028)
+
+- Ref img, source: [twt@](https://x.com/Orihime_chan0/status/2127545716557979680)
+
+- Ref img, source: [twt@](https://x.com/AlexKontorovich/status/2127839085901291541)
+
+# ---
+
+- Ref img, source: [twt@](https://x.com/ElonMuskAOC/status/2127651408082260048)
+
+# ---
+
+- Ref img, source: [twt@](https://x.com/FeralBrooke/status/2127462857608778119)
+
+- Ref img, source: [twt@](https://x.com/Tmbenedict/status/2127692859709018140)
+
+# ---
+
+# ---
+
+- Ref img, source: [twt@](https://x.com/wonderofscience/status/2127827263307542667)
+
+- Ref img, source: [twt@](https://x.com/alex_conneau/status/2127826167809876231)
+
+# ---
 # --- 
 
 - Ref img, source: [twt@](https://x.com/wonderofscience/status/2126738067218186600)
