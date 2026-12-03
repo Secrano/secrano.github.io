@@ -17,6 +17,18 @@
 
 # ---
 # ---
+
+- Ref img, source: [twt@](https://x.com/fraserpricee/status/2127782489372393534)
+
+- Ref img, source: [twt@](https://x.com/stimograph/status/2128204565585764729)
+
+- Ref img, source: [twt@](https://x.com/eastdakota/status/2128329678633287903)
+
+- Ref img, source: [twt@](https://x.com/hengki24/status/2128403543472452065)
+
+# ---
+# ---
+
 - Ref img, source: [twt@](https://x.com/jeremyphoward/status/2127804901778723010)
 
 - Ref img, source: [twt@](https://x.com/shub0414/status/2127681609503482028)
