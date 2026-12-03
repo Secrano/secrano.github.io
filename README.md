@@ -9,6 +9,15 @@
 # ---
 # ---
 
+- Ref img, source: [twt@](https://www.instagram.com/p/DgXI9frjOzM/?utm_source=ig_web_copy_link)
+
+# ---
+
+- Ref img, source: [twt@](https://x.com/Its_lakshya_ai/status/2127805813284868295)
+
+# ---
+# ---
+
 - Ref img, source: [twt@](https://x.com/jeremyphoward/status/2127804901778723010)
 
 - Ref img, source: [twt@](https://x.com/shub0414/status/2127681609503482028)
