@@ -1,5 +1,15 @@
 # secrano.github.io
 
+--- Git Day: L5E1 - triple tn.
+
+# ---
+
+- Ref img, source: [twt@](https://x.com/HAL09999/status/2129634217428418671)
+
+# ---
+
+<br/>
+
 --- Git Day: L5D4 - war.
 
 # ---
