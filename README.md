@@ -1,5 +1,33 @@
 # secrano.github.io
 
+--- Git Day: L5E8 - cnt bitch.
+
+# ---
+
+- Ref img, source: [twt@](https://x.com/wonderofscience/status/2130669826032926876)
+
+- Ref img, source: [twt@](https://x.com/moqme/status/2130633571610087764)
+
+# ---
+
+- Ref img, source: [twt@](https://x.com/ichikawa_385/status/2130596439579607198)
+
+# ---
+
+- Ref img, source: [twt@](https://x.com/kubo_manami_/status/2130598850696183868)
+
+# ---
+
+- Ref img, source: [twt@](https://x.com/Sco_ttie/status/1637741014504083456)
+
+# ---
+
+- Ref img, source: [twt@](https://x.com/washanapple/status/2130595830247911783)
+
+# ---
+
+<br/>
+
 --- Git Day: L5E1 - triple tn.
 
 # ---
