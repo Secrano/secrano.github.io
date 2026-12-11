@@ -4,6 +4,33 @@
 
 # ---
 
+- Ref img, source: [twt@](https://www.instagram.com/p/DgbsQ5Hsweo/?utm_source=ig_web_copy_link)
+
+- Ref img, source: [twt@](https://www.instagram.com/p/DgbsQ5Hsweo/?utm_source=ig_web_copy_link)
+
+- Ref img, source: [twt@](https://www.instagram.com/reel/Deszl5WtssS/?utm_source=ig_web_copy_link&lqvp=NTc4MTIwNjQ2YQ==)
+
+- Ref img, source: [twt@](https://www.instagram.com/p/DgotoFYqfeK/?utm_source=ig_web_copy_link&avpt=NTc4MTIwNjQ2YQ==)
+
+# ---
+# ---
+
+- Ref img, source: [twt@](https://www.instagram.com/p/DgwV2mcmC-t/?utm_source=ig_web_copy_link&lqvp=NTc4MTIwNjQ2YQ==)
+
+# ---
+# ---
+
+- Ref img, source: [twt@](https://x.com/4kpapers/status/2131164587647189226)
+
+- Ref img, source: [twt@](https://x.com/prasanOP01/status/2131033154597314676)
+
+# ---
+
+- Ref img, source: [twt@](https://x.com/createthematrix/status/2131253766481743967)
+
+# ---
+# ---
+
 - Ref img, source: [twt@](https://www.instagram.com/p/Dgxc3c8EUXM/?utm_source=ig_web_copy_link)
 
 # ---
