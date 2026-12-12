@@ -4,6 +4,23 @@
 
 # ---
 
+- Ref img, source: [twt@](https://x.com/666KArt/status/2131449241214349514)
+
+# ---
+
+- Ref img, source: [twt@](https://x.com/minsi_desu/status/2131366594387538381)
+
+# ---
+
+- Ref img, source: [twt@](https://x.com/AestheticsAuraa/status/2131516879256612933)
+
+# ---
+
+- Ref img, source: [twt@](https://x.com/Nitto_Photo/status/2131312711514615915)
+
+# ---
+# ---
+
 - Ref img, source: [twt@](https://www.instagram.com/p/DgbsQ5Hsweo/?utm_source=ig_web_copy_link)
 
 - Ref img, source: [twt@](https://www.instagram.com/p/DgbsQ5Hsweo/?utm_source=ig_web_copy_link)
