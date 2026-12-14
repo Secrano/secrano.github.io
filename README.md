@@ -4,6 +4,10 @@
 
 # ---
 
+- Ref img, source: [twt@](https://x.com/Pulaxki/status/2132170876430749820)
+
+# ---
+
 - Ref img, source: [twt@](https://x.com/j_kichi2023/status/2131592381401121172)
 
 - Ref img, source: [twt@](https://x.com/ssoktopic/status/2131529420880183582)
@@ -11,6 +15,10 @@
 # --- 
 
 - Ref img, source: [twt@](https://www.instagram.com/reel/DgH9Vn4Bg0S/?utm_source=ig_web_copy_link)
+
+# ---
+
+- Ref img, source: [twt@](https://x.com/j_kichi2023/status/2132314799283610062)
 
 # ---
 # ---
