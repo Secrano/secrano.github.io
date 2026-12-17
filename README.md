@@ -1,5 +1,24 @@
 # secrano.github.io
 
+--- Git Day: L5F5 - buddha palm.
+
+# ---
+
+- Ref img, source: [twt@](https://www.instagram.com/p/DhDl51_BAcg/?utm_source=ig_web_copy_link)
+
+# ---
+
+- Ref img, source: [twt@](https://www.instagram.com/reel/DhD2otzBFPg/?utm_source=ig_web_copy_link&knvt=NTc4MTIwNjQ2YQ==)
+
+# ---
+
+- Ref img, source: [twt@](https://x.com/animes3l/status/2133612812010238312)
+
+# ---
+# ---
+
+<br/>
+
 --- Git Day: L5E8 - cnt bitch.
 
 # ---
