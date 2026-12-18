@@ -3,6 +3,7 @@
 --- Git Day: L5F5 - buddha palm.
 
 # ---
+# ---
 
 - Ref img, source: [twt@](https://www.instagram.com/p/DhDl51_BAcg/?utm_source=ig_web_copy_link)
 
@@ -13,6 +14,16 @@
 # ---
 
 - Ref img, source: [twt@](https://x.com/animes3l/status/2133612812010238312)
+
+# ---
+
+- Ref img, source: [twt@](https://www.instagram.com/reel/DhFKb_LS-ey/?utm_source=ig_web_copy_link&jplx=NTc4MTIwNjQ2YQ==)
+
+- Ref img, source: [twt@](https://www.instagram.com/p/DhDte2pkV1d/?utm_source=ig_web_copy_link&cnvx=NTc4MTIwNjQ2YQ==)
+
+# ---
+
+- Ref img, source: [twt@](https://x.com/pcjusthere/status/2133744055116788090)
 
 # ---
 # ---
