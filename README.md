@@ -1,5 +1,15 @@
 # secrano.github.io
 
+--- Git Day: L5G2 - retro ffx
+
+# ---
+
+- Ref img, source: [twt@](https://www.instagram.com/reel/DhF7NbVjHjN/?utm_source=ig_web_copy_link)
+
+# ---
+
+<br/>
+
 --- Git Day: L5F5 - buddha palm.
 
 # ---
