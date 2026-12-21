@@ -1,5 +1,58 @@
 # secrano.github.io
 
+--- Git Day: L5G9 - xmas time.
+
+# ---
+
+- Ref img, source: [twt@](https://x.com/myovbee/status/2114997223981539354)
+
+- Ref img, source: [twt@](https://x.com/animes3l/status/2134895464747340023)
+
+# ---
+# ---
+
+- Ref img, source: [twt@](https://www.instagram.com/reel/DhK5vHKNMbx/?utm_source=ig_web_copy_link&jplx=NTc4MTIwNjQ2YQ==)
+
+- Ref img, source: [twt@](https://www.instagram.com/reel/DhJlTgChr64/)
+
+# ---
+
+- Ref img, source: [twt@](https://www.instagram.com/p/DhAEyQ3lj1F/?utm_source=ig_web_copy_link&bqrl=NTc4MTIwNjQ2YQ==)
+
+# ---
+
+- Ref img, source: [twt@](https://www.instagram.com/kingdomhearts/p/DgytvkOjHUQ/)
+
+# ---
+# --- 
+
+- Ref img, source: [twt@](https://www.instagram.com/reel/DgeFUzChiVr/?utm_source=ig_web_copy_link&gwpx=NTc4MTIwNjQ2YQ==)
+
+# ---
+
+- Ref img, source: [twt@](https://www.instagram.com/p/DgdIX4gv1Bc/?utm_source=ig_web_copy_link&cnvx=NTc4MTIwNjQ2YQ==)
+
+# ---
+
+- Ref img, source: [twt@](https://x.com/MARUmasa03/status/2134500220839100477)
+
+- Ref img, source: [twt@](https://x.com/lilChihuahua97/status/2134707178275533123)
+
+# ---
+
+- Ref img, source: [twt@](https://x.com/Traveller_2025/status/2134777716960313607)
+
+# ---
+
+- Ref img, source: [twt@](https://x.com/AgustinLebron3/status/2134636533416337720)
+
+- Ref img, source: [twt@](https://x.com/hoohooh_bb/status/2134550709966196873)
+
+# ---
+# ---
+
+<br/>
+
 --- Git Day: L5G2 - retro ffx.
 
 # ---
