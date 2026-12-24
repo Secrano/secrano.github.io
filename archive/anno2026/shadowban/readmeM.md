@@ -49,7 +49,7 @@ bp nose.
 
 {./shorts/AJhTeOxJHB8}.
 
- ow they changed the gui 
+ ow they changed the gui <br/>
 layout and algo too, gj gj.
 
 N.
