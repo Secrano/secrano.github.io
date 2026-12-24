@@ -60,14 +60,14 @@ They need to get buried.
 
 Cockass mf.
 
-One single pers cant 
+One single pers cant  <br/>
  change the world.
 
 u dstill a follower bitch.
 
 - not the same bruv.
 
-Even better, now i dun 
+Even better, now i dun  <br/>
  even need a face.
 
 Stashing everything.
@@ -88,7 +88,7 @@ Mad crazy old.
 
 Even fam rememberd.
 
-They ask me to 
+They ask me to  <br/>
  open twitch, lol.
 
 No more bk pain u say.
@@ -98,7 +98,7 @@ Stop trolling.
 
 ---
 
-do u even know wat a
+do u even know wat a  <br/>
  king is, read pt 2.
 
 u not the one bruv.
@@ -111,7 +111,7 @@ Blissful retreat, qinghe.
 
 Everything after ch1, 1st boss.
 
-I need that inner for my
+I need that inner for my  <br/>
  Hexi snowy hengdao.
 
 Still stuck on lunar goddess.
@@ -120,7 +120,7 @@ Still stuck on lunar goddess.
 
 Bugs getting better, no pun.
 
-- waiting my cooks to
+- waiting my cooks to  <br/>
  return my gourds.
 
 they be cookin'.
