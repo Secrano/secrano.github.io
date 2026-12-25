@@ -56,9 +56,13 @@ vincent spree
 
 - Ref img, source: [twt@](https://www.instagram.com/reel/De9IEjHhGfO/?utm_source=ig_web_copy_link&cnvx=NTc4MTIwNjQ2YQ==)
 
+<br/>
+
 ppl in wcII waiting for updaye.
 
 - Ref img, source: [twt@](https://www.instagram.com/reel/DhBC4UZx4T8/?utm_source=ig_web_copy_link&hvrq=NTc4MTIwNjQ2YQ==)
+
+<br/>
 
 they cookin
 
@@ -70,6 +74,8 @@ they cookin
 
 - Ref img, source: [twt@](https://youtube.com/shorts/ymH0Wln2Lfk?is=JyVLMkhNhLUZ5lgS)
 
+<br/>
+
 they got pills for everything, <br/>
  dtay clean bitches.
 
@@ -77,11 +83,15 @@ they got pills for everything, <br/>
 
 - Ref img, source: [twt@](https://youtu.be/CHRtRVisPIA?is=ygh-1uSyVqRlGuYJ)
 
+<br/>
+
 where are the strings, mf.
 
 - Ref img, source: [twt@](https://youtube.com/shorts/OkO8R_mdGes?is=gXogXnKx1tsZ3IR7)
 
 - Ref img, source: [twt@](https://youtube.com/shorts/JqEkWQxSuUs?is=3YKWGmXW7tO_gHCX)
+
+<br/>
 
 //
 
