@@ -87,7 +87,7 @@ no sis, over there.
 
 //
 
-dis was a thing, 
+dis was a thing, <br/>
  now they kings.
 
 - Ref img, source: [twt@](https://www.instagram.com/p/DhhLpPakZfI/?utm_source=ig_web_copy_link)
@@ -114,7 +114,7 @@ kr noona diff.
 
 - Ref img, source: [twt@](https://www.instagram.com/reel/DeJvc2juDLf/?utm_source=ig_web_copy_link&jplx=NTc4MTIwNjQ2YQ==)
 
-end of story, 
+end of story, <br/>
  make it snow.
 
 - Ref img, source: [twt@](https://www.instagram.com/p/DhDaxyIyvtz/?utm_source=ig_web_copy_link&fqnt=NTc4MTIwNjQ2YQ==)
@@ -131,7 +131,7 @@ bought too many ducks.
 
 banqet.
 
-trying w mashed pota 
+trying w mashed pota <br/>
  till oven burns.
 
 b re
@@ -166,7 +166,7 @@ dats y u dun talk to mfs.
 
 fn risotto, then duck fries.
 
-Building my lib
+Building my lib <br/>
  for private use.
 
 You play w ur own toys.
