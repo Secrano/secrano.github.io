@@ -1,6 +1,6 @@
 # secrano.github.io
 
-# --- Git Day L5H6 - [nw blusky acc](https://bsky.app/profile/secrano.bsky.social).
+--- Git Day L5H6 - [nw blusky acc](https://bsky.app/profile/secrano.bsky.social).
 
 # ---
 
