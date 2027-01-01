@@ -1,5 +1,21 @@
 # secrano.github.io
 
+# --- Git Day L5H6 - [nw blusky acc](https://bsky.app/profile/secrano.bsky.social).
+
+# ---
+
+- Ref img, source: [twt@](https://bsky.app/profile/abetsukasa.bsky.social/post/3n5zq3grq7c2m)
+
+- Ref img, source: [twt@](https://bsky.app/profile/dailybunnies.bsky.social/post/3n62sx3sjss2o)
+
+# ---
+
+- Ref img, source: [twt@](https://x.com/potatokk5/status/2139135077582086225)
+
+# ---
+
+<br/>
+
 --- Git Day: L5G9 - xmas time.
 
 # ---
