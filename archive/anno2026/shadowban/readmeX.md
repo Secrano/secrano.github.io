@@ -102,7 +102,7 @@ funni dem bitches <br/>
 
 - Ref img, source: [twt@](https://www.instagram.com/reel/DhGJ4N1pMCx/?utm_source=ig_web_copy_link&knvt=NTc4MTIwNjQ2YQ==)
 
-u attract the past,
+u attract the past, <br/>
  am attract the future.
 
 - Ref img, source: [twt@](https://www.instagram.com/p/Dg-ptk6mnaI/?utm_source=ig_web_copy_link&bqrl=NTc4MTIwNjQ2YQ==)
